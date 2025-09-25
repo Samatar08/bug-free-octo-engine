@@ -1,0 +1,16 @@
+#bug-free-octo-engine
+
+Short: Python-based log parser, rule-engine and report generator for security alerts.
+
+## Contents
+- parser.py
+- rules.json
+- report_generator.py
+- sample_logs/
+
+## Quick run
+1. `python3 parser.py sample_logs/access.log`
+2. `python3 report_generator.py alerts.csv` (generates report.html/csv)
+
+## Notes
+- Configurable thresholds in `rules.json`.
